@@ -19,6 +19,7 @@
 - [cops.py](https://github.com/Vypersan/cops.py)
 - [Kitsune browser legacy](https://github.com/Vypersan/Kitsune-browser)
 - [Vandals bot](https://github.com/Vypersan/Vandals-Bot)
+- [Raven](https://github.com/Vypersan/raven-releases) my own take on a chat app. Secure, self hosted. No premium features. Servers, dms, web rtc and more to be added in the future.
 
 ### Commissions:
 Currently **OPEN** for these categories:
