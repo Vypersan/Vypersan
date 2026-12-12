@@ -13,13 +13,14 @@
 ### Current WIP projects:
 - [PROJECT HAKAI](https://github.com/VyperSan/project-hakai)
 - [Unofficial c-ops bot](https://yokaigroup.gg/projects/unofficial_cops_bot)
+- [Raven](https://github.com/Vypersan/raven-releases) my own take on a chat app. Secure, self hosted. No premium features. Servers, dms, web rtc and more to be added in the future.
+
 
 ### Finished projects:
 - [Critical ops Golden OX: Season 1](https://gox.yokaigroup.gg) (COMPLETED, WEBSITE OFFLINE)
 - [cops.py](https://github.com/Vypersan/cops.py)
 - [Kitsune browser legacy](https://github.com/Vypersan/Kitsune-browser)
 - [Vandals bot](https://github.com/Vypersan/Vandals-Bot)
-- [Raven](https://github.com/Vypersan/raven-releases) my own take on a chat app. Secure, self hosted. No premium features. Servers, dms, web rtc and more to be added in the future.
 
 ### Commissions:
 Currently **OPEN** for these categories:
